@@ -1,158 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Terms of Service — LuxLinx</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #0a0a0a;
-      color: #e8e8e8;
-      margin: 0;
-      line-height: 1.65;
-      font-size: 15px;
-    }
-    a { color: #d4af37; }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
-    h1 { color: #d4af37; font-size: 1.75rem; margin-bottom: 8px; }
-    h2 { color: #f5f5f5; font-size: 1.15rem; margin-top: 32px; margin-bottom: 8px; }
-    p, li { color: #ccc; }
-    ul { padding-left: 1.25rem; }
-    .updated { color: #888; font-size: 0.9rem; margin-bottom: 32px; }
-    nav { margin-bottom: 32px; font-size: 0.9rem; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms &amp; Conditions — LuxLinx</title>
+<meta name="description" content="LuxLinx Terms & Conditions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0A0A0A;--gold:#C9A227;--gold-bright:#D4AF37;
+  --gold-dim:rgba(201,162,39,.30);--gold-faint:rgba(201,162,39,.12);
+  --text:#F5F1E6;--muted:#A39C8D;--muted-2:#7D776B;
+  --sans:'Manrope','Helvetica Neue',Arial,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --gold-grad:linear-gradient(135deg,#E8CB6B,#C9A227 55%,#9A7B1D);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;padding-top:72px;
+}
+::selection{background:var(--gold);color:#0A0A0A}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(760px,92%);margin:0 auto}
+.wordmark{
+  font-weight:600;letter-spacing:.4em;text-transform:uppercase;
+  background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;
+  padding-left:.4em;
+}
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(10,10,10,.9);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--gold-faint);padding:14px 0;
+}
+.nav-inner{width:min(1120px,92%);margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:12px}
+.nav-logo .wordmark{font-size:15px}
+.back{font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);transition:color .3s}
+.back:hover{color:var(--gold)}
+header{padding:72px 0 20px;text-align:left}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.38em;text-transform:uppercase;color:var(--muted-2);margin-bottom:14px}
+h1{
+  font-weight:700;font-size:clamp(30px,5vw,42px);line-height:1.12;margin-bottom:12px;
+  background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.meta{color:var(--muted-2);font-size:13px}
+.dl{
+  display:inline-flex;align-items:center;gap:9px;margin-top:26px;
+  padding:12px 28px;border-radius:999px;
+  font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--gold-grad);color:#0A0A0A;transition:all .35s var(--ease);
+}
+.dl:hover{box-shadow:0 8px 28px rgba(212,175,55,.3);transform:translateY(-2px)}
+main{padding:36px 0 90px}
+main h2{
+  font-size:17px;font-weight:700;color:var(--gold-bright);
+  margin:38px 0 10px;letter-spacing:.02em;
+}
+main p{color:var(--muted);font-size:15px;margin-bottom:12px}
+main p b{color:var(--text);font-weight:600}
+.rule{height:1px;background:linear-gradient(90deg,var(--gold-dim),transparent);border:0;margin:34px 0}
+footer{border-top:1px solid var(--gold-faint);padding:34px 0;background:#080808;text-align:center;color:var(--muted-2);font-size:12px;letter-spacing:.06em}
+footer a{color:var(--gold)}
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <nav><a href="/">Home</a> · <a href="/privacy.html">Privacy</a> · <a href="/support.html">Support</a></nav>
-    <h1>Terms of Service</h1>
-    <p class="updated">Last updated: July 17, 2026</p>
 
-    <p>
-      These Terms of Service (&ldquo;Terms&rdquo;) govern your access to and use of the LuxLinx mobile application and website
-      (collectively, the &ldquo;Service&rdquo;) operated by LuxLinx (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;).
-      By creating an account or using the Service, you agree to these Terms.
-    </p>
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo" aria-label="LuxLinx home">
+      <img src="data:image/jpeg;base64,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" alt="LuxLinx monogram" width="54" height="32" style="width:54px;height:32px;object-fit:cover;display:block">
+      <span class="wordmark">LuxLinx</span>
+    </a>
+    <a href="/" class="back">← Back to Home</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Legal</p>
+    <h1>Terms &amp; Conditions</h1>
+    <p class="meta">Effective date: July 27, 2026</p>
+    <a class="dl" href="/luxlinx-terms.pdf" download>⤓ &nbsp;Download PDF</a>
+  </header>
+
+  <main>
+    <p>Welcome to LuxLinx. These Terms &amp; Conditions ("Terms") govern your access to and use of the LuxLinx mobile application and website (together, the "Service"), operated by LuxLinx ("LuxLinx," "we," "us"). By creating an account, downloading the app, or using the Service, you agree to these Terms.</p>
+    <hr class="rule">
 
     <h2>1. Eligibility</h2>
-    <p>
-      You must be at least 18 years old and capable of forming a binding contract to use LuxLinx.
-      By using the Service, you represent that you meet these requirements.
-    </p>
+    <p>You must be at least 18 years old to use LuxLinx. Certain experiences — including nightlife venues and bottle service — may require you to be 21 or older. You are responsible for meeting the age and entry requirements of any venue or provider.</p>
 
-    <h2>2. Account Registration</h2>
-    <p>
-      You are responsible for maintaining the confidentiality of your account credentials and for all activity under your account.
-      You agree to provide accurate information and to update it as needed. Notify us immediately of unauthorized use of your account.
-    </p>
+    <h2>2. The Service</h2>
+    <p>LuxLinx is a discovery and planning platform. We help members find experiences — nightlife, dining, yachts, rides, jets, and similar — and organize plans with other members. <b>LuxLinx does not own, operate, or provide the experiences listed on the Service.</b> Venues, charters, and other providers are independent businesses responsible for their own services, pricing, and policies.</p>
 
-    <h2>3. Membership and Subscriptions</h2>
-    <p>
-      LuxLinx may offer free and paid membership features, including messaging access and Gold Host membership.
-      Paid subscriptions are billed through Stripe on a recurring basis unless canceled. Prices and features are displayed in the app
-      and may change with notice where required by law.
-    </p>
-    <ul>
-      <li>Subscription fees are charged to the payment method you provide through Stripe.</li>
-      <li>You may cancel subscriptions according to instructions provided at checkout or by contacting support.</li>
-      <li>Except where required by law, fees are non-refundable once a billing period has started.</li>
-      <li>We may modify, suspend, or discontinue membership tiers or features at any time.</li>
-    </ul>
+    <h2>3. Plans &amp; Cost Splitting</h2>
+    <p>The Service allows members to host or join plans and view estimated per-person costs. Cost figures shown in the app are <b>estimates provided by hosts or members</b> and are not quotes or guarantees. Any payments, reservations, or agreements are made between members and/or providers directly. Hosts are responsible for the accuracy of their plans and for honoring commitments made to guests.</p>
 
-    <h2>4. Host and Join Experiences</h2>
-    <p>
-      Members with appropriate membership may publish hosted experiences and request to join experiences published by others.
-      LuxLinx is a platform that facilitates discovery and communication; we do not operate venues, provide transportation,
-      or guarantee the safety, quality, or legality of any third-party event.
-    </p>
-    <ul>
-      <li>Hosts are solely responsible for their events, guest approvals, cancellations, pricing, and compliance with applicable laws.</li>
-      <li>Guests participate at their own risk and should exercise independent judgment before attending any experience.</li>
-      <li>LuxLinx is not a party to agreements between members and is not responsible for disputes, injuries, losses, or damages arising from offline interactions.</li>
-    </ul>
+    <h2>4. Member Conduct</h2>
+    <p>You agree to use the Service respectfully and lawfully. You will not misrepresent yourself, harass other members, post unlawful or offensive content, or use the Service for any fraudulent or illegal purpose. We may remove content or suspend accounts that violate these Terms.</p>
 
-    <h2>5. Acceptable Use</h2>
-    <p>You agree not to:</p>
-    <ul>
-      <li>Use the Service for unlawful, fraudulent, harassing, abusive, or discriminatory purposes;</li>
-      <li>Post false, misleading, or impersonating content;</li>
-      <li>Share content that is obscene, threatening, or infringes others&rsquo; rights;</li>
-      <li>Scrape, reverse engineer, or attempt unauthorized access to the Service or other users&rsquo; accounts;</li>
-      <li>Use the Service to spam, solicit, or advertise without permission;</li>
-      <li>Circumvent membership limits, payment systems, or security features.</li>
-    </ul>
-    <p>
-      We may suspend or terminate accounts that violate these Terms or that we reasonably believe pose a risk to the community.
-    </p>
+    <h2>5. Safety &amp; Assumption of Risk</h2>
+    <p>Meeting other members and attending experiences involves inherent risk. Use good judgment when joining plans or meeting people through the Service. To the fullest extent permitted by law, you assume all risks arising from your participation in any experience arranged through the Service.</p>
 
-    <h2>6. User Content</h2>
-    <p>
-      You retain ownership of content you submit. By posting content on LuxLinx, you grant us a non-exclusive, worldwide,
-      royalty-free license to host, store, display, and distribute that content solely to operate and improve the Service.
-      You represent that you have the rights to post your content and that it does not violate any law or third-party rights.
-    </p>
+    <h2>6. Intellectual Property</h2>
+    <p>The LuxLinx name, logo, and all content and materials in the Service are owned by LuxLinx or its licensors and are protected by intellectual-property laws. You may not copy, modify, or distribute them without our prior written consent.</p>
 
-    <h2>7. Privacy</h2>
-    <p>
-      Our collection and use of personal information is described in our
-      <a href="/privacy.html">Privacy Policy</a>, which is incorporated into these Terms by reference.
-    </p>
+    <h2>7. Disclaimers &amp; Limitation of Liability</h2>
+    <p>The Service is provided "as is" and "as available," without warranties of any kind. To the fullest extent permitted by law, LuxLinx will not be liable for indirect, incidental, or consequential damages, or for the acts or omissions of members, venues, or experience providers.</p>
 
-    <h2>8. Intellectual Property</h2>
-    <p>
-      The Service, including the LuxLinx name, logo, design, and software, is owned by LuxLinx or its licensors and is protected
-      by intellectual property laws. You may not copy, modify, or distribute our materials without prior written consent.
-    </p>
+    <h2>8. Termination</h2>
+    <p>You may stop using the Service at any time. We may suspend or terminate your access if you violate these Terms or misuse the Service.</p>
 
-    <h2>9. Disclaimers</h2>
-    <p>
-      THE SERVICE IS PROVIDED &ldquo;AS IS&rdquo; AND &ldquo;AS AVAILABLE&rdquo; WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED,
-      INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SERVICE
-      WILL BE UNINTERRUPTED, ERROR-FREE, OR SECURE.
-    </p>
+    <h2>9. Changes to These Terms</h2>
+    <p>We may update these Terms from time to time. If we make material changes, we will notify you through the Service. Continued use after changes take effect constitutes acceptance of the updated Terms.</p>
 
-    <h2>10. Limitation of Liability</h2>
-    <p>
-      TO THE MAXIMUM EXTENT PERMITTED BY LAW, LUXLINX AND ITS OFFICERS, DIRECTORS, EMPLOYEES, AND AGENTS WILL NOT BE LIABLE
-      FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, OR GOODWILL,
-      ARISING FROM YOUR USE OF THE SERVICE OR ANY OFFLINE EXPERIENCE OR INTERACTION WITH OTHER MEMBERS.
-      OUR TOTAL LIABILITY FOR ANY CLAIM RELATING TO THE SERVICE SHALL NOT EXCEED THE GREATER OF (A) THE AMOUNT YOU PAID US
-      IN THE TWELVE (12) MONTHS BEFORE THE CLAIM OR (B) ONE HUNDRED U.S. DOLLARS ($100).
-    </p>
+    <h2>10. Contact</h2>
+    <p>Questions about these Terms? Contact us at <a href="mailto:luxlinx1111@gmail.com" style="color:var(--gold)">luxlinx1111@gmail.com</a>.</p>
+  </main>
+</div>
 
-    <h2>11. Indemnification</h2>
-    <p>
-      You agree to indemnify and hold harmless LuxLinx from claims, damages, losses, and expenses (including reasonable attorneys&rsquo; fees)
-      arising from your use of the Service, your content, your hosted experiences, or your violation of these Terms or applicable law.
-    </p>
-
-    <h2>12. Termination</h2>
-    <p>
-      You may stop using the Service at any time. We may suspend or terminate your access at any time, with or without notice,
-      for conduct that we believe violates these Terms or harms the Service or other users.
-    </p>
-
-    <h2>13. Governing Law</h2>
-    <p>
-      These Terms are governed by the laws of the State of Texas, United States, without regard to conflict-of-law principles.
-      You agree that exclusive jurisdiction for disputes arising from these Terms or the Service shall be in the state or federal
-      courts located in Texas, unless otherwise required by applicable law.
-    </p>
-
-    <h2>14. Changes to Terms</h2>
-    <p>
-      We may update these Terms from time to time. We will post the updated Terms on this page and update the &ldquo;Last updated&rdquo; date.
-      Continued use after changes constitutes acceptance.
-    </p>
-
-    <h2>15. Contact</h2>
-    <p>
-      <strong>LuxLinx</strong><br />
-      Email: <a href="mailto:luxlinx1111@gmail.com">luxlinx1111@gmail.com</a><br />
-      Website: <a href="https://luxlinxapp.com">https://luxlinxapp.com</a>
-    </p>
-  </div>
+<footer>
+  © <span id="yr">2026</span> LuxLinx. All rights reserved. &nbsp;·&nbsp; <a href="/">luxlinxapp.com</a>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
 </body>
 </html>
